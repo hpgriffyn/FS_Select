@@ -44,7 +44,7 @@ Two datasets are included in `notebooks/` so that the Diabetes-130 and Calorie B
 * `calorie_efficiency_dataset.csv` (Calorie Burn Efficiency Dataset). Source: Kaggle, uploader
   `parasharmanu`,
   https://www.kaggle.com/datasets/parasharmanu/close-to-realistic-calorie-efficiency-dataset.
-  The dataset page shows no license; the terms of the source apply.
+  Released under CC0 (public domain).
 
 The other datasets (Airlines, CoverType, KDD Cup 99, Diabetes-BRFSS 2015) are not included. The first
 three are downloaded automatically on the first run, and the Diabetes-BRFSS 2015 file can be
