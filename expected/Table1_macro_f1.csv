@@ -1,0 +1,61 @@
+dataset,method,mean,fs_better,fs_ns,fs_worse
+Airlines,Random,0.622414,11,3,0
+Airlines,Budgets+Groups,0.623947,0,14,0
+Airlines,Fast Selection,0.623997,,,
+Airlines,Moderate,0.56951,12,2,0
+Airlines,k-Center,0.608871,14,0,0
+Airlines,EL2N,0.3673,14,0,0
+Airlines,GraNd,0.370385,,,
+Airlines,CRAIG,0.606342,13,0,1
+Airlines,Forgetting,0.439947,14,0,0
+Airlines,Full data,0.6227,,,
+CalorieBurn,Random,0.43885,14,0,0
+CalorieBurn,Budgets+Groups,0.444884,0,14,0
+CalorieBurn,Fast Selection,0.444974,,,
+CalorieBurn,Moderate,0.414489,14,0,0
+CalorieBurn,k-Center,0.37922,14,0,0
+CalorieBurn,EL2N,0.274863,14,0,0
+CalorieBurn,GraNd,0.275677,,,
+CalorieBurn,CRAIG,0.439461,14,0,0
+CalorieBurn,Forgetting,0.350983,14,0,0
+CalorieBurn,Full data,0.4389,,,
+CoverType,Random,0.519738,14,0,0
+CoverType,Budgets+Groups,0.539459,0,14,0
+CoverType,Fast Selection,0.539584,,,
+CoverType,Moderate,0.399699,14,0,0
+CoverType,k-Center,0.484745,14,0,0
+CoverType,EL2N,0.240065,14,0,0
+CoverType,GraNd,0.226519,,,
+CoverType,CRAIG,0.528822,10,1,3
+CoverType,Forgetting,0.366601,14,0,0
+CoverType,Full data,0.5215,,,
+Diabetes,Random,0.584383,14,0,0
+Diabetes,Budgets+Groups,0.607057,0,14,0
+Diabetes,Fast Selection,0.607203,,,
+Diabetes,Moderate,0.581678,12,0,2
+Diabetes,k-Center,0.48423,14,0,0
+Diabetes,EL2N,0.268832,14,0,0
+Diabetes,GraNd,0.307654,,,
+Diabetes,CRAIG,0.607639,7,0,7
+Diabetes,Forgetting,0.433881,14,0,0
+Diabetes,Full data,0.5833,,,
+Diabetes130US,Random,0.388433,11,3,0
+Diabetes130US,Budgets+Groups,0.397017,0,13,1
+Diabetes130US,Fast Selection,0.396848,,,
+Diabetes130US,Moderate,0.374012,10,1,3
+Diabetes130US,k-Center,0.367296,8,6,0
+Diabetes130US,EL2N,0.273296,14,0,0
+Diabetes130US,GraNd,0.279079,,,
+Diabetes130US,CRAIG,0.413494,0,0,14
+Diabetes130US,Forgetting,0.313082,14,0,0
+Diabetes130US,Full data,0.3845,,,
+KDDCup99,Random,0.648242,13,1,0
+KDDCup99,Budgets+Groups,0.752858,0,14,0
+KDDCup99,Fast Selection,0.756835,,,
+KDDCup99,Moderate,0.494097,14,0,0
+KDDCup99,k-Center,0.759774,2,11,1
+KDDCup99,EL2N,0.665711,8,6,0
+KDDCup99,GraNd,0.694837,,,
+KDDCup99,CRAIG,0.77211,0,8,6
+KDDCup99,Forgetting,0.703002,8,6,0
+KDDCup99,Full data,0.7742,,,

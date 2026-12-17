@@ -1,0 +1,13 @@
+dataset,variant,repeats,train_s_mean,train_s_std,acc,ll,f1,bacc
+Airlines,Full data,10,3.278,0.328,64.06,0.6299,0.6227,62.43
+Airlines,Full data (balanced),10,3.925,0.314,63.84,0.6352,0.6337,63.35
+CalorieBurn,Full data,10,7.784,0.607,94.53,0.2528,0.4389,40.42
+CalorieBurn,Full data (balanced),10,8.821,0.356,64.38,1.0274,0.3399,40.77
+CoverType,Full data,10,31.913,2.618,72.29,0.6321,0.5215,50.13
+CoverType,Full data (balanced),10,32.062,1.982,59.81,0.933,0.504,70.71
+Diabetes,Full data,10,0.605,0.074,86.21,0.3221,0.5833,56.72
+Diabetes,Full data (balanced),10,0.792,0.094,73.15,0.5304,0.6323,74.39
+Diabetes130US,Full data,10,4.344,1.279,58.31,0.8768,0.3845,40.45
+Diabetes130US,Full data (balanced),10,6.275,2.009,50.13,1.0149,0.4421,46.74
+KDDCup99,Full data,10,64.154,4.955,99.93,0.004,0.7742,76.11
+KDDCup99,Full data (balanced),10,49.403,10.14,98.91,0.0582,0.6403,86.48

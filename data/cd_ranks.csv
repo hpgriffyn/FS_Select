@@ -1,0 +1,33 @@
+metric,blocks,method,avg_rank,cd,friedman_chi2,friedman_p
+macro-F1,84,Random,4.44048,1.14561,398.651,4.6437e-82
+macro-F1,84,Budgets+Groups,2.4881,1.14561,398.651,4.6437e-82
+macro-F1,84,Fast Selection,2,1.14561,398.651,4.6437e-82
+macro-F1,84,Moderate,5.5119,1.14561,398.651,4.6437e-82
+macro-F1,84,k-Center,4.71429,1.14561,398.651,4.6437e-82
+macro-F1,84,EL2N,7.67857,1.14561,398.651,4.6437e-82
+macro-F1,84,CRAIG,2.71429,1.14561,398.651,4.6437e-82
+macro-F1,84,Forgetting,6.45238,1.14561,398.651,4.6437e-82
+macro-F1,6,Random,4.33333,4.28648,32.4444,3.35902e-05
+macro-F1,6,Budgets+Groups,2.5,4.28648,32.4444,3.35902e-05
+macro-F1,6,Fast Selection,1.83333,4.28648,32.4444,3.35902e-05
+macro-F1,6,Moderate,5.83333,4.28648,32.4444,3.35902e-05
+macro-F1,6,k-Center,4.83333,4.28648,32.4444,3.35902e-05
+macro-F1,6,EL2N,7.66667,4.28648,32.4444,3.35902e-05
+macro-F1,6,CRAIG,2.33333,4.28648,32.4444,3.35902e-05
+macro-F1,6,Forgetting,6.66667,4.28648,32.4444,3.35902e-05
+balanced accuracy,84,Random,5.09524,1.14561,369.476,8.31696e-76
+balanced accuracy,84,Budgets+Groups,2.61905,1.14561,369.476,8.31696e-76
+balanced accuracy,84,Fast Selection,2.16667,1.14561,369.476,8.31696e-76
+balanced accuracy,84,Moderate,3.32143,1.14561,369.476,8.31696e-76
+balanced accuracy,84,k-Center,4.89286,1.14561,369.476,8.31696e-76
+balanced accuracy,84,EL2N,7.66667,1.14561,369.476,8.31696e-76
+balanced accuracy,84,CRAIG,3.58333,1.14561,369.476,8.31696e-76
+balanced accuracy,84,Forgetting,6.65476,1.14561,369.476,8.31696e-76
+balanced accuracy,6,Random,5.16667,4.28648,30.6111,7.33258e-05
+balanced accuracy,6,Budgets+Groups,2.66667,4.28648,30.6111,7.33258e-05
+balanced accuracy,6,Fast Selection,2,4.28648,30.6111,7.33258e-05
+balanced accuracy,6,Moderate,3.16667,4.28648,30.6111,7.33258e-05
+balanced accuracy,6,k-Center,5.16667,4.28648,30.6111,7.33258e-05
+balanced accuracy,6,EL2N,7.83333,4.28648,30.6111,7.33258e-05
+balanced accuracy,6,CRAIG,3.16667,4.28648,30.6111,7.33258e-05
+balanced accuracy,6,Forgetting,6.83333,4.28648,30.6111,7.33258e-05

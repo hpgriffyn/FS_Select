@@ -1,0 +1,757 @@
+dataset,Name,Ratio,sel
+Airlines,Budgets+Groups,1,2.14636
+Airlines,Budgets+Groups,2,2.06
+Airlines,Budgets+Groups,3,2.07752
+Airlines,Budgets+Groups,4,2.0694
+Airlines,Budgets+Groups,5,2.04816
+Airlines,Budgets+Groups,10,2.06724
+Airlines,Budgets+Groups,15,2.045
+Airlines,Budgets+Groups,20,2.03492
+Airlines,Budgets+Groups,25,2.08847
+Airlines,Budgets+Groups,30,2.07791
+Airlines,Budgets+Groups,35,2.06375
+Airlines,Budgets+Groups,40,2.09099
+Airlines,Budgets+Groups,45,2.08253
+Airlines,Budgets+Groups,50,2.08585
+Airlines,CRAIG,1,83.1454
+Airlines,CRAIG,2,98.9325
+Airlines,CRAIG,3,114.886
+Airlines,CRAIG,4,127.559
+Airlines,CRAIG,5,134.899
+Airlines,CRAIG,10,152.833
+Airlines,CRAIG,15,163.907
+Airlines,CRAIG,20,173.294
+Airlines,CRAIG,25,181.751
+Airlines,CRAIG,30,189.426
+Airlines,CRAIG,35,196.606
+Airlines,CRAIG,40,203.138
+Airlines,CRAIG,45,209.153
+Airlines,CRAIG,50,214.917
+Airlines,EL2N,1,1.20778
+Airlines,EL2N,2,1.21149
+Airlines,EL2N,3,1.13988
+Airlines,EL2N,4,1.14707
+Airlines,EL2N,5,1.17073
+Airlines,EL2N,10,1.14811
+Airlines,EL2N,15,1.16778
+Airlines,EL2N,20,1.16556
+Airlines,EL2N,25,1.16976
+Airlines,EL2N,30,1.13654
+Airlines,EL2N,35,1.17019
+Airlines,EL2N,40,1.15605
+Airlines,EL2N,45,1.17229
+Airlines,EL2N,50,1.15121
+Airlines,Fast Selection,1,3.22457
+Airlines,Fast Selection,2,2.69573
+Airlines,Fast Selection,3,2.92017
+Airlines,Fast Selection,4,2.77946
+Airlines,Fast Selection,5,2.76152
+Airlines,Fast Selection,10,2.73441
+Airlines,Fast Selection,15,2.73281
+Airlines,Fast Selection,20,2.75818
+Airlines,Fast Selection,25,2.83791
+Airlines,Fast Selection,30,2.74199
+Airlines,Fast Selection,35,2.71333
+Airlines,Fast Selection,40,2.81644
+Airlines,Fast Selection,45,2.86698
+Airlines,Fast Selection,50,2.84807
+Airlines,Forgetting,1,1.48796
+Airlines,Forgetting,2,1.48252
+Airlines,Forgetting,3,1.48174
+Airlines,Forgetting,4,1.50524
+Airlines,Forgetting,5,1.48554
+Airlines,Forgetting,10,1.48422
+Airlines,Forgetting,15,1.50677
+Airlines,Forgetting,20,1.48165
+Airlines,Forgetting,25,1.52213
+Airlines,Forgetting,30,1.46961
+Airlines,Forgetting,35,1.4923
+Airlines,Forgetting,40,1.47803
+Airlines,Forgetting,45,1.51679
+Airlines,Forgetting,50,1.48277
+Airlines,GraNd,1,1.39924
+Airlines,GraNd,2,1.32432
+Airlines,GraNd,3,1.27496
+Airlines,GraNd,4,1.26553
+Airlines,GraNd,5,1.29047
+Airlines,GraNd,10,1.26716
+Airlines,GraNd,15,1.30843
+Airlines,GraNd,20,1.28419
+Airlines,GraNd,25,1.38188
+Airlines,GraNd,30,1.23886
+Airlines,GraNd,35,1.32667
+Airlines,GraNd,40,1.33625
+Airlines,GraNd,45,1.33058
+Airlines,GraNd,50,1.28732
+Airlines,Moderate,1,2.6993
+Airlines,Moderate,2,2.20727
+Airlines,Moderate,3,2.16484
+Airlines,Moderate,4,2.16831
+Airlines,Moderate,5,2.10862
+Airlines,Moderate,10,2.15346
+Airlines,Moderate,15,2.21131
+Airlines,Moderate,20,2.14023
+Airlines,Moderate,25,2.13496
+Airlines,Moderate,30,2.13853
+Airlines,Moderate,35,2.2913
+Airlines,Moderate,40,2.17625
+Airlines,Moderate,45,2.20707
+Airlines,Moderate,50,2.1638
+Airlines,Random,1,0.00163541
+Airlines,Random,2,0.00110728
+Airlines,Random,3,0.00396802
+Airlines,Random,4,0.0040654
+Airlines,Random,5,0.0049743
+Airlines,Random,10,0.00821188
+Airlines,Random,15,0.0074932
+Airlines,Random,20,0.00897643
+Airlines,Random,25,0.0120011
+Airlines,Random,30,0.0141895
+Airlines,Random,35,0.0106793
+Airlines,Random,40,0.0109742
+Airlines,Random,45,0.0129304
+Airlines,Random,50,0.0192474
+Airlines,k-Center,1,2.3471
+Airlines,k-Center,2,3.99064
+Airlines,k-Center,3,5.57793
+Airlines,k-Center,4,7.26583
+Airlines,k-Center,5,8.89344
+Airlines,k-Center,10,17.1466
+Airlines,k-Center,15,25.6697
+Airlines,k-Center,20,34.0843
+Airlines,k-Center,25,42.3591
+Airlines,k-Center,30,50.577
+Airlines,k-Center,35,58.7698
+Airlines,k-Center,40,66.9456
+Airlines,k-Center,45,75.044
+Airlines,k-Center,50,83.2752
+CalorieBurn,Budgets+Groups,1,4.58139
+CalorieBurn,Budgets+Groups,2,4.32877
+CalorieBurn,Budgets+Groups,3,4.192
+CalorieBurn,Budgets+Groups,4,4.1966
+CalorieBurn,Budgets+Groups,5,4.296
+CalorieBurn,Budgets+Groups,10,4.21999
+CalorieBurn,Budgets+Groups,15,4.27491
+CalorieBurn,Budgets+Groups,20,4.20063
+CalorieBurn,Budgets+Groups,25,4.21323
+CalorieBurn,Budgets+Groups,30,4.34372
+CalorieBurn,Budgets+Groups,35,4.33233
+CalorieBurn,Budgets+Groups,40,4.36284
+CalorieBurn,Budgets+Groups,45,4.354
+CalorieBurn,Budgets+Groups,50,4.15514
+CalorieBurn,CRAIG,1,283.788
+CalorieBurn,CRAIG,2,335.324
+CalorieBurn,CRAIG,3,371.629
+CalorieBurn,CRAIG,4,400.606
+CalorieBurn,CRAIG,5,424.583
+CalorieBurn,CRAIG,10,502.944
+CalorieBurn,CRAIG,15,549.734
+CalorieBurn,CRAIG,20,583.049
+CalorieBurn,CRAIG,25,609.251
+CalorieBurn,CRAIG,30,630.916
+CalorieBurn,CRAIG,35,649.524
+CalorieBurn,CRAIG,40,666.03
+CalorieBurn,CRAIG,45,680.981
+CalorieBurn,CRAIG,50,694.711
+CalorieBurn,EL2N,1,2.671
+CalorieBurn,EL2N,2,2.58331
+CalorieBurn,EL2N,3,2.50362
+CalorieBurn,EL2N,4,2.50078
+CalorieBurn,EL2N,5,2.53259
+CalorieBurn,EL2N,10,2.52341
+CalorieBurn,EL2N,15,2.48448
+CalorieBurn,EL2N,20,2.51648
+CalorieBurn,EL2N,25,2.53568
+CalorieBurn,EL2N,30,2.60969
+CalorieBurn,EL2N,35,2.5788
+CalorieBurn,EL2N,40,2.60886
+CalorieBurn,EL2N,45,2.49618
+CalorieBurn,EL2N,50,2.467
+CalorieBurn,Fast Selection,1,5.75547
+CalorieBurn,Fast Selection,2,4.86272
+CalorieBurn,Fast Selection,3,4.78018
+CalorieBurn,Fast Selection,4,4.87245
+CalorieBurn,Fast Selection,5,4.87782
+CalorieBurn,Fast Selection,10,5.03487
+CalorieBurn,Fast Selection,15,4.90649
+CalorieBurn,Fast Selection,20,4.99245
+CalorieBurn,Fast Selection,25,5.06876
+CalorieBurn,Fast Selection,30,5.15207
+CalorieBurn,Fast Selection,35,5.17361
+CalorieBurn,Fast Selection,40,5.34127
+CalorieBurn,Fast Selection,45,5.1203
+CalorieBurn,Fast Selection,50,4.75532
+CalorieBurn,Forgetting,1,2.22901
+CalorieBurn,Forgetting,2,2.20071
+CalorieBurn,Forgetting,3,2.17079
+CalorieBurn,Forgetting,4,2.22182
+CalorieBurn,Forgetting,5,2.18845
+CalorieBurn,Forgetting,10,2.27033
+CalorieBurn,Forgetting,15,2.22559
+CalorieBurn,Forgetting,20,2.24364
+CalorieBurn,Forgetting,25,2.29939
+CalorieBurn,Forgetting,30,2.22359
+CalorieBurn,Forgetting,35,2.24432
+CalorieBurn,Forgetting,40,2.30378
+CalorieBurn,Forgetting,45,2.18275
+CalorieBurn,Forgetting,50,2.18421
+CalorieBurn,GraNd,1,2.76141
+CalorieBurn,GraNd,2,2.52778
+CalorieBurn,GraNd,3,2.5369
+CalorieBurn,GraNd,4,2.56058
+CalorieBurn,GraNd,5,2.58597
+CalorieBurn,GraNd,10,2.63741
+CalorieBurn,GraNd,15,2.56654
+CalorieBurn,GraNd,20,2.58898
+CalorieBurn,GraNd,25,2.57781
+CalorieBurn,GraNd,30,2.66044
+CalorieBurn,GraNd,35,2.64338
+CalorieBurn,GraNd,40,2.63694
+CalorieBurn,GraNd,45,2.56408
+CalorieBurn,GraNd,50,2.53143
+CalorieBurn,Moderate,1,1.41857
+CalorieBurn,Moderate,2,0.773149
+CalorieBurn,Moderate,3,0.839229
+CalorieBurn,Moderate,4,0.781798
+CalorieBurn,Moderate,5,0.845963
+CalorieBurn,Moderate,10,0.758859
+CalorieBurn,Moderate,15,0.774183
+CalorieBurn,Moderate,20,0.786541
+CalorieBurn,Moderate,25,0.928302
+CalorieBurn,Moderate,30,0.910373
+CalorieBurn,Moderate,35,0.881005
+CalorieBurn,Moderate,40,0.892801
+CalorieBurn,Moderate,45,1.09522
+CalorieBurn,Moderate,50,0.639752
+CalorieBurn,Random,1,0.00182831
+CalorieBurn,Random,2,0.00119536
+CalorieBurn,Random,3,0.00669872
+CalorieBurn,Random,4,0.00821546
+CalorieBurn,Random,5,0.0074786
+CalorieBurn,Random,10,0.0126862
+CalorieBurn,Random,15,0.0132373
+CalorieBurn,Random,20,0.0161598
+CalorieBurn,Random,25,0.0195932
+CalorieBurn,Random,30,0.0254323
+CalorieBurn,Random,35,0.0281134
+CalorieBurn,Random,40,0.0376749
+CalorieBurn,Random,45,0.0362677
+CalorieBurn,Random,50,0.0289941
+CalorieBurn,k-Center,1,1.98848
+CalorieBurn,k-Center,2,3.47363
+CalorieBurn,k-Center,3,4.945
+CalorieBurn,k-Center,4,6.36942
+CalorieBurn,k-Center,5,7.79937
+CalorieBurn,k-Center,10,15.0301
+CalorieBurn,k-Center,15,22.3611
+CalorieBurn,k-Center,20,29.6089
+CalorieBurn,k-Center,25,36.9176
+CalorieBurn,k-Center,30,44.2418
+CalorieBurn,k-Center,35,51.4538
+CalorieBurn,k-Center,40,58.7391
+CalorieBurn,k-Center,45,66.0344
+CalorieBurn,k-Center,50,73.2637
+CoverType,Budgets+Groups,1,3.47427
+CoverType,Budgets+Groups,2,3.43648
+CoverType,Budgets+Groups,3,3.43733
+CoverType,Budgets+Groups,4,3.45316
+CoverType,Budgets+Groups,5,3.45436
+CoverType,Budgets+Groups,10,3.47852
+CoverType,Budgets+Groups,15,3.48494
+CoverType,Budgets+Groups,20,3.50453
+CoverType,Budgets+Groups,25,3.51279
+CoverType,Budgets+Groups,30,3.4869
+CoverType,Budgets+Groups,35,3.48658
+CoverType,Budgets+Groups,40,3.54666
+CoverType,Budgets+Groups,45,3.5437
+CoverType,Budgets+Groups,50,3.55962
+CoverType,CRAIG,1,74.1507
+CoverType,CRAIG,2,88.4645
+CoverType,CRAIG,3,97.3211
+CoverType,CRAIG,4,104.861
+CoverType,CRAIG,5,110.804
+CoverType,CRAIG,10,129.306
+CoverType,CRAIG,15,141.126
+CoverType,CRAIG,20,149.936
+CoverType,CRAIG,25,157.177
+CoverType,CRAIG,30,163.508
+CoverType,CRAIG,35,169.183
+CoverType,CRAIG,40,174.377
+CoverType,CRAIG,45,179.205
+CoverType,CRAIG,50,183.703
+CoverType,EL2N,1,2.62517
+CoverType,EL2N,2,2.65651
+CoverType,EL2N,3,2.62816
+CoverType,EL2N,4,2.64159
+CoverType,EL2N,5,2.66135
+CoverType,EL2N,10,2.64487
+CoverType,EL2N,15,2.6422
+CoverType,EL2N,20,2.66296
+CoverType,EL2N,25,2.66825
+CoverType,EL2N,30,2.69519
+CoverType,EL2N,35,2.68336
+CoverType,EL2N,40,2.69162
+CoverType,EL2N,45,2.686
+CoverType,EL2N,50,2.68603
+CoverType,Fast Selection,1,4.01045
+CoverType,Fast Selection,2,4.07295
+CoverType,Fast Selection,3,4.08999
+CoverType,Fast Selection,4,4.09454
+CoverType,Fast Selection,5,4.04303
+CoverType,Fast Selection,10,4.14744
+CoverType,Fast Selection,15,4.08668
+CoverType,Fast Selection,20,4.11636
+CoverType,Fast Selection,25,4.25204
+CoverType,Fast Selection,30,4.20689
+CoverType,Fast Selection,35,4.15328
+CoverType,Fast Selection,40,4.4431
+CoverType,Fast Selection,45,4.43598
+CoverType,Fast Selection,50,4.39257
+CoverType,Forgetting,1,2.52401
+CoverType,Forgetting,2,2.52823
+CoverType,Forgetting,3,2.53827
+CoverType,Forgetting,4,2.52168
+CoverType,Forgetting,5,2.53163
+CoverType,Forgetting,10,2.53735
+CoverType,Forgetting,15,2.52981
+CoverType,Forgetting,20,2.54701
+CoverType,Forgetting,25,2.56406
+CoverType,Forgetting,30,2.58113
+CoverType,Forgetting,35,2.58384
+CoverType,Forgetting,40,2.5718
+CoverType,Forgetting,45,2.60053
+CoverType,Forgetting,50,2.57819
+CoverType,GraNd,1,2.71791
+CoverType,GraNd,2,2.72611
+CoverType,GraNd,3,2.72746
+CoverType,GraNd,4,2.72162
+CoverType,GraNd,5,2.74564
+CoverType,GraNd,10,2.76185
+CoverType,GraNd,15,2.76103
+CoverType,GraNd,20,2.76224
+CoverType,GraNd,25,2.76411
+CoverType,GraNd,30,2.78033
+CoverType,GraNd,35,2.83009
+CoverType,GraNd,40,2.81751
+CoverType,GraNd,45,2.81126
+CoverType,GraNd,50,2.82358
+CoverType,Moderate,1,1.58007
+CoverType,Moderate,2,1.32521
+CoverType,Moderate,3,1.28744
+CoverType,Moderate,4,1.28366
+CoverType,Moderate,5,1.45582
+CoverType,Moderate,10,1.5146
+CoverType,Moderate,15,1.40229
+CoverType,Moderate,20,1.34285
+CoverType,Moderate,25,1.40332
+CoverType,Moderate,30,1.6124
+CoverType,Moderate,35,1.60622
+CoverType,Moderate,40,1.94806
+CoverType,Moderate,45,1.86782
+CoverType,Moderate,50,1.79898
+CoverType,Random,1,0.00145901
+CoverType,Random,2,0.00095065
+CoverType,Random,3,0.00353094
+CoverType,Random,4,0.0038275
+CoverType,Random,5,0.00411221
+CoverType,Random,10,0.00520584
+CoverType,Random,15,0.0097471
+CoverType,Random,20,0.00860634
+CoverType,Random,25,0.0117067
+CoverType,Random,30,0.011712
+CoverType,Random,35,0.0170278
+CoverType,Random,40,0.0135556
+CoverType,Random,45,0.0166257
+CoverType,Random,50,0.0304784
+CoverType,k-Center,1,1.34836
+CoverType,k-Center,2,2.34081
+CoverType,k-Center,3,3.32797
+CoverType,k-Center,4,4.30179
+CoverType,k-Center,5,5.28588
+CoverType,k-Center,10,10.1514
+CoverType,k-Center,15,15.0758
+CoverType,k-Center,20,20.0315
+CoverType,k-Center,25,24.8702
+CoverType,k-Center,30,29.8
+CoverType,k-Center,35,34.661
+CoverType,k-Center,40,39.6471
+CoverType,k-Center,45,44.6743
+CoverType,k-Center,50,49.6481
+Diabetes,Budgets+Groups,1,0.867836
+Diabetes,Budgets+Groups,2,0.872636
+Diabetes,Budgets+Groups,3,0.87408
+Diabetes,Budgets+Groups,4,0.868395
+Diabetes,Budgets+Groups,5,0.87491
+Diabetes,Budgets+Groups,10,0.865128
+Diabetes,Budgets+Groups,15,0.878337
+Diabetes,Budgets+Groups,20,0.882126
+Diabetes,Budgets+Groups,25,0.878408
+Diabetes,Budgets+Groups,30,0.8819
+Diabetes,Budgets+Groups,35,0.876714
+Diabetes,Budgets+Groups,40,0.883244
+Diabetes,Budgets+Groups,45,0.876123
+Diabetes,Budgets+Groups,50,0.881591
+Diabetes,CRAIG,1,63.5591
+Diabetes,CRAIG,2,76.7393
+Diabetes,CRAIG,3,84.0769
+Diabetes,CRAIG,4,89.3271
+Diabetes,CRAIG,5,93.5525
+Diabetes,CRAIG,10,108.926
+Diabetes,CRAIG,15,119.685
+Diabetes,CRAIG,20,128.563
+Diabetes,CRAIG,25,136.258
+Diabetes,CRAIG,30,143.255
+Diabetes,CRAIG,35,149.619
+Diabetes,CRAIG,40,155.455
+Diabetes,CRAIG,45,160.85
+Diabetes,CRAIG,50,165.958
+Diabetes,EL2N,1,0.51977
+Diabetes,EL2N,2,0.517916
+Diabetes,EL2N,3,0.520184
+Diabetes,EL2N,4,0.51074
+Diabetes,EL2N,5,0.52812
+Diabetes,EL2N,10,0.515757
+Diabetes,EL2N,15,0.523048
+Diabetes,EL2N,20,0.518406
+Diabetes,EL2N,25,0.524871
+Diabetes,EL2N,30,0.520995
+Diabetes,EL2N,35,0.538178
+Diabetes,EL2N,40,0.526668
+Diabetes,EL2N,45,0.524589
+Diabetes,EL2N,50,0.519516
+Diabetes,Fast Selection,1,1.18693
+Diabetes,Fast Selection,2,1.12744
+Diabetes,Fast Selection,3,1.11617
+Diabetes,Fast Selection,4,1.13317
+Diabetes,Fast Selection,5,1.14913
+Diabetes,Fast Selection,10,1.12658
+Diabetes,Fast Selection,15,1.12478
+Diabetes,Fast Selection,20,1.14578
+Diabetes,Fast Selection,25,1.14203
+Diabetes,Fast Selection,30,1.15846
+Diabetes,Fast Selection,35,1.22549
+Diabetes,Fast Selection,40,1.16307
+Diabetes,Fast Selection,45,1.15329
+Diabetes,Fast Selection,50,1.16862
+Diabetes,Forgetting,1,0.641524
+Diabetes,Forgetting,2,0.654814
+Diabetes,Forgetting,3,0.651359
+Diabetes,Forgetting,4,0.650533
+Diabetes,Forgetting,5,0.644561
+Diabetes,Forgetting,10,0.656025
+Diabetes,Forgetting,15,0.661406
+Diabetes,Forgetting,20,0.657809
+Diabetes,Forgetting,25,0.650356
+Diabetes,Forgetting,30,0.655386
+Diabetes,Forgetting,35,0.643279
+Diabetes,Forgetting,40,0.673068
+Diabetes,Forgetting,45,0.651882
+Diabetes,Forgetting,50,0.649332
+Diabetes,GraNd,1,0.562694
+Diabetes,GraNd,2,0.54365
+Diabetes,GraNd,3,0.55787
+Diabetes,GraNd,4,0.546787
+Diabetes,GraNd,5,0.544832
+Diabetes,GraNd,10,0.555161
+Diabetes,GraNd,15,0.553699
+Diabetes,GraNd,20,0.556009
+Diabetes,GraNd,25,0.547359
+Diabetes,GraNd,30,0.559911
+Diabetes,GraNd,35,0.551338
+Diabetes,GraNd,40,0.552049
+Diabetes,GraNd,45,0.569074
+Diabetes,GraNd,50,0.567082
+Diabetes,Moderate,1,0.473784
+Diabetes,Moderate,2,0.402368
+Diabetes,Moderate,3,0.403582
+Diabetes,Moderate,4,0.402652
+Diabetes,Moderate,5,0.400712
+Diabetes,Moderate,10,0.394938
+Diabetes,Moderate,15,0.39288
+Diabetes,Moderate,20,0.409904
+Diabetes,Moderate,25,0.419516
+Diabetes,Moderate,30,0.434573
+Diabetes,Moderate,35,0.463892
+Diabetes,Moderate,40,0.411956
+Diabetes,Moderate,45,0.414156
+Diabetes,Moderate,50,0.453402
+Diabetes,Random,1,0.00061857
+Diabetes,Random,2,0.00102115
+Diabetes,Random,3,0.00240352
+Diabetes,Random,4,0.00247826
+Diabetes,Random,5,0.00354279
+Diabetes,Random,10,0.0036271
+Diabetes,Random,15,0.00329917
+Diabetes,Random,20,0.00484349
+Diabetes,Random,25,0.00986375
+Diabetes,Random,30,0.00715245
+Diabetes,Random,35,0.00936654
+Diabetes,Random,40,0.0114304
+Diabetes,Random,45,0.0107915
+Diabetes,Random,50,0.016391
+Diabetes,k-Center,1,0.58807
+Diabetes,k-Center,2,1.02966
+Diabetes,k-Center,3,1.4723
+Diabetes,k-Center,4,1.91972
+Diabetes,k-Center,5,2.33168
+Diabetes,k-Center,10,4.49353
+Diabetes,k-Center,15,6.6961
+Diabetes,k-Center,20,8.80218
+Diabetes,k-Center,25,10.9749
+Diabetes,k-Center,30,13.156
+Diabetes,k-Center,35,15.3485
+Diabetes,k-Center,40,17.5676
+Diabetes,k-Center,45,19.753
+Diabetes,k-Center,50,21.9568
+Diabetes130US,Budgets+Groups,1,0.709348
+Diabetes130US,Budgets+Groups,2,0.730707
+Diabetes130US,Budgets+Groups,3,0.707132
+Diabetes130US,Budgets+Groups,4,0.714067
+Diabetes130US,Budgets+Groups,5,0.709871
+Diabetes130US,Budgets+Groups,10,0.702694
+Diabetes130US,Budgets+Groups,15,0.712471
+Diabetes130US,Budgets+Groups,20,0.716196
+Diabetes130US,Budgets+Groups,25,0.71046
+Diabetes130US,Budgets+Groups,30,0.704188
+Diabetes130US,Budgets+Groups,35,0.711371
+Diabetes130US,Budgets+Groups,40,0.708391
+Diabetes130US,Budgets+Groups,45,0.70763
+Diabetes130US,Budgets+Groups,50,0.711887
+Diabetes130US,CRAIG,1,15.7074
+Diabetes130US,CRAIG,2,16.6297
+Diabetes130US,CRAIG,3,17.9656
+Diabetes130US,CRAIG,4,19.4028
+Diabetes130US,CRAIG,5,20.6262
+Diabetes130US,CRAIG,10,24.4109
+Diabetes130US,CRAIG,15,27.014
+Diabetes130US,CRAIG,20,29.1836
+Diabetes130US,CRAIG,25,31.1008
+Diabetes130US,CRAIG,30,32.8203
+Diabetes130US,CRAIG,35,34.422
+Diabetes130US,CRAIG,40,35.9253
+Diabetes130US,CRAIG,45,37.3428
+Diabetes130US,CRAIG,50,38.7003
+Diabetes130US,EL2N,1,0.495267
+Diabetes130US,EL2N,2,0.498286
+Diabetes130US,EL2N,3,0.494769
+Diabetes130US,EL2N,4,0.500536
+Diabetes130US,EL2N,5,0.49553
+Diabetes130US,EL2N,10,0.496636
+Diabetes130US,EL2N,15,0.49362
+Diabetes130US,EL2N,20,0.493508
+Diabetes130US,EL2N,25,0.492301
+Diabetes130US,EL2N,30,0.496344
+Diabetes130US,EL2N,35,0.493836
+Diabetes130US,EL2N,40,0.493743
+Diabetes130US,EL2N,45,0.494071
+Diabetes130US,EL2N,50,0.495596
+Diabetes130US,Fast Selection,1,1.0384
+Diabetes130US,Fast Selection,2,1.3292
+Diabetes130US,Fast Selection,3,1.05154
+Diabetes130US,Fast Selection,4,1.10862
+Diabetes130US,Fast Selection,5,1.04827
+Diabetes130US,Fast Selection,10,1.03933
+Diabetes130US,Fast Selection,15,1.23669
+Diabetes130US,Fast Selection,20,1.05407
+Diabetes130US,Fast Selection,25,1.06277
+Diabetes130US,Fast Selection,30,1.05139
+Diabetes130US,Fast Selection,35,1.041
+Diabetes130US,Fast Selection,40,1.04863
+Diabetes130US,Fast Selection,45,1.04604
+Diabetes130US,Fast Selection,50,1.0416
+Diabetes130US,Forgetting,1,1.26004
+Diabetes130US,Forgetting,2,1.25669
+Diabetes130US,Forgetting,3,1.25703
+Diabetes130US,Forgetting,4,1.25601
+Diabetes130US,Forgetting,5,1.25776
+Diabetes130US,Forgetting,10,1.2557
+Diabetes130US,Forgetting,15,1.25588
+Diabetes130US,Forgetting,20,1.2591
+Diabetes130US,Forgetting,25,1.25609
+Diabetes130US,Forgetting,30,1.25553
+Diabetes130US,Forgetting,35,1.25813
+Diabetes130US,Forgetting,40,1.2547
+Diabetes130US,Forgetting,45,1.25576
+Diabetes130US,Forgetting,50,1.25766
+Diabetes130US,GraNd,1,0.571985
+Diabetes130US,GraNd,2,0.586346
+Diabetes130US,GraNd,3,0.570886
+Diabetes130US,GraNd,4,0.569273
+Diabetes130US,GraNd,5,0.573251
+Diabetes130US,GraNd,10,0.574721
+Diabetes130US,GraNd,15,0.573731
+Diabetes130US,GraNd,20,0.570499
+Diabetes130US,GraNd,25,0.572201
+Diabetes130US,GraNd,30,0.560963
+Diabetes130US,GraNd,35,0.571852
+Diabetes130US,GraNd,40,0.568018
+Diabetes130US,GraNd,45,0.568974
+Diabetes130US,GraNd,50,0.566062
+Diabetes130US,Moderate,1,0.724118
+Diabetes130US,Moderate,2,0.822626
+Diabetes130US,Moderate,3,0.72954
+Diabetes130US,Moderate,4,0.923179
+Diabetes130US,Moderate,5,0.688767
+Diabetes130US,Moderate,10,1.03209
+Diabetes130US,Moderate,15,0.705785
+Diabetes130US,Moderate,20,0.719816
+Diabetes130US,Moderate,25,0.851963
+Diabetes130US,Moderate,30,0.689136
+Diabetes130US,Moderate,35,0.683314
+Diabetes130US,Moderate,40,0.709744
+Diabetes130US,Moderate,45,0.711681
+Diabetes130US,Moderate,50,0.717127
+Diabetes130US,Random,1,0.00075514
+Diabetes130US,Random,2,0.00061167
+Diabetes130US,Random,3,0.00076136
+Diabetes130US,Random,4,0.00173374
+Diabetes130US,Random,5,0.0009332
+Diabetes130US,Random,10,0.00156003
+Diabetes130US,Random,15,0.00103628
+Diabetes130US,Random,20,0.00100961
+Diabetes130US,Random,25,0.0011906
+Diabetes130US,Random,30,0.00168341
+Diabetes130US,Random,35,0.00179212
+Diabetes130US,Random,40,0.00187308
+Diabetes130US,Random,45,0.00184099
+Diabetes130US,Random,50,0.00193952
+Diabetes130US,k-Center,1,0.549395
+Diabetes130US,k-Center,2,0.947405
+Diabetes130US,k-Center,3,1.35272
+Diabetes130US,k-Center,4,1.79009
+Diabetes130US,k-Center,5,2.21282
+Diabetes130US,k-Center,10,4.26343
+Diabetes130US,k-Center,15,6.40723
+Diabetes130US,k-Center,20,8.45311
+Diabetes130US,k-Center,25,10.5373
+Diabetes130US,k-Center,30,12.6271
+Diabetes130US,k-Center,35,14.8059
+Diabetes130US,k-Center,40,16.905
+Diabetes130US,k-Center,45,19.0128
+Diabetes130US,k-Center,50,21.0787
+KDDCup99,Budgets+Groups,1,3.97446
+KDDCup99,Budgets+Groups,2,3.94621
+KDDCup99,Budgets+Groups,3,3.945
+KDDCup99,Budgets+Groups,4,3.95286
+KDDCup99,Budgets+Groups,5,3.9695
+KDDCup99,Budgets+Groups,10,3.99877
+KDDCup99,Budgets+Groups,15,3.98822
+KDDCup99,Budgets+Groups,20,4.00339
+KDDCup99,Budgets+Groups,25,4.04611
+KDDCup99,Budgets+Groups,30,4.04705
+KDDCup99,Budgets+Groups,35,4.06258
+KDDCup99,Budgets+Groups,40,4.01119
+KDDCup99,Budgets+Groups,45,4.04952
+KDDCup99,Budgets+Groups,50,4.00223
+KDDCup99,CRAIG,1,64.8933
+KDDCup99,CRAIG,2,70.7514
+KDDCup99,CRAIG,3,75.1057
+KDDCup99,CRAIG,4,78.4568
+KDDCup99,CRAIG,5,81.6333
+KDDCup99,CRAIG,10,93.0127
+KDDCup99,CRAIG,15,100.13
+KDDCup99,CRAIG,20,105.844
+KDDCup99,CRAIG,25,111.749
+KDDCup99,CRAIG,30,116.833
+KDDCup99,CRAIG,35,120.743
+KDDCup99,CRAIG,40,123.944
+KDDCup99,CRAIG,45,126.728
+KDDCup99,CRAIG,50,129.231
+KDDCup99,EL2N,1,3.27759
+KDDCup99,EL2N,2,3.26196
+KDDCup99,EL2N,3,3.26159
+KDDCup99,EL2N,4,3.262
+KDDCup99,EL2N,5,3.28481
+KDDCup99,EL2N,10,3.27988
+KDDCup99,EL2N,15,3.27973
+KDDCup99,EL2N,20,3.29044
+KDDCup99,EL2N,25,3.30016
+KDDCup99,EL2N,30,3.31305
+KDDCup99,EL2N,35,3.30429
+KDDCup99,EL2N,40,3.3121
+KDDCup99,EL2N,45,3.27607
+KDDCup99,EL2N,50,3.25913
+KDDCup99,Fast Selection,1,4.75355
+KDDCup99,Fast Selection,2,4.59213
+KDDCup99,Fast Selection,3,4.56825
+KDDCup99,Fast Selection,4,4.69114
+KDDCup99,Fast Selection,5,4.69953
+KDDCup99,Fast Selection,10,4.84821
+KDDCup99,Fast Selection,15,4.90938
+KDDCup99,Fast Selection,20,4.92235
+KDDCup99,Fast Selection,25,5.00803
+KDDCup99,Fast Selection,30,5.34615
+KDDCup99,Fast Selection,35,5.30646
+KDDCup99,Fast Selection,40,5.2927
+KDDCup99,Fast Selection,45,4.59265
+KDDCup99,Fast Selection,50,4.48934
+KDDCup99,Forgetting,1,5.56486
+KDDCup99,Forgetting,2,5.55488
+KDDCup99,Forgetting,3,5.55422
+KDDCup99,Forgetting,4,5.58381
+KDDCup99,Forgetting,5,5.58128
+KDDCup99,Forgetting,10,5.61167
+KDDCup99,Forgetting,15,5.61832
+KDDCup99,Forgetting,20,5.63093
+KDDCup99,Forgetting,25,5.6417
+KDDCup99,Forgetting,30,5.65101
+KDDCup99,Forgetting,35,5.63342
+KDDCup99,Forgetting,40,5.65116
+KDDCup99,Forgetting,45,5.59329
+KDDCup99,Forgetting,50,5.53336
+KDDCup99,GraNd,1,3.37772
+KDDCup99,GraNd,2,3.38341
+KDDCup99,GraNd,3,3.42051
+KDDCup99,GraNd,4,3.42234
+KDDCup99,GraNd,5,3.46399
+KDDCup99,GraNd,10,3.43514
+KDDCup99,GraNd,15,3.44936
+KDDCup99,GraNd,20,3.48362
+KDDCup99,GraNd,25,3.52882
+KDDCup99,GraNd,30,3.55193
+KDDCup99,GraNd,35,3.55022
+KDDCup99,GraNd,40,3.56071
+KDDCup99,GraNd,45,3.43401
+KDDCup99,GraNd,50,3.32603
+KDDCup99,Moderate,1,1.72128
+KDDCup99,Moderate,2,1.82618
+KDDCup99,Moderate,3,1.81826
+KDDCup99,Moderate,4,1.96544
+KDDCup99,Moderate,5,2.20949
+KDDCup99,Moderate,10,2.03812
+KDDCup99,Moderate,15,2.21396
+KDDCup99,Moderate,20,2.32713
+KDDCup99,Moderate,25,2.19714
+KDDCup99,Moderate,30,3.10862
+KDDCup99,Moderate,35,3.01893
+KDDCup99,Moderate,40,2.24443
+KDDCup99,Moderate,45,1.83212
+KDDCup99,Moderate,50,1.63955
+KDDCup99,Random,1,0.00072232
+KDDCup99,Random,2,0.00067881
+KDDCup99,Random,3,0.00236593
+KDDCup99,Random,4,0.00367103
+KDDCup99,Random,5,0.00355112
+KDDCup99,Random,10,0.00659158
+KDDCup99,Random,15,0.00610518
+KDDCup99,Random,20,0.00731781
+KDDCup99,Random,25,0.00865629
+KDDCup99,Random,30,0.0133778
+KDDCup99,Random,35,0.0164199
+KDDCup99,Random,40,0.0148707
+KDDCup99,Random,45,0.0245527
+KDDCup99,Random,50,0.0233399
+KDDCup99,k-Center,1,1.44539
+KDDCup99,k-Center,2,2.47434
+KDDCup99,k-Center,3,3.44417
+KDDCup99,k-Center,4,4.41769
+KDDCup99,k-Center,5,5.40807
+KDDCup99,k-Center,10,10.1607
+KDDCup99,k-Center,15,14.8874
+KDDCup99,k-Center,20,19.5617
+KDDCup99,k-Center,25,24.2403
+KDDCup99,k-Center,30,28.9516
+KDDCup99,k-Center,35,33.6578
+KDDCup99,k-Center,40,38.4482
+KDDCup99,k-Center,45,43.2279
+KDDCup99,k-Center,50,47.9208

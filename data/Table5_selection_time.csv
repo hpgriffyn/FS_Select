@@ -1,0 +1,55 @@
+dataset,method,sel_time_s,times_FS
+Airlines,Random,0.00860384,0.00305475
+Airlines,Budgets+Groups,2.07415,0.736418
+Airlines,Fast Selection,2.81654,1
+Airlines,Moderate,2.2118,0.785291
+Airlines,k-Center,34.4247,12.2223
+Airlines,EL2N,1.16532,0.413741
+Airlines,GraNd,1.30828,0.464497
+Airlines,CRAIG,160.318,56.9201
+Airlines,Forgetting,1.49123,0.529456
+CalorieBurn,Random,0.0173982,0.0034455
+CalorieBurn,Budgets+Groups,4.2894,0.84946
+CalorieBurn,Fast Selection,5.04955,1
+CalorieBurn,Moderate,0.88041,0.174354
+CalorieBurn,k-Center,30.159,5.97261
+CalorieBurn,EL2N,2.54371,0.503749
+CalorieBurn,GraNd,2.59855,0.514609
+CalorieBurn,CRAIG,527.362,104.437
+CalorieBurn,Forgetting,2.22774,0.441176
+CoverType,Random,0.00989613,0.00236647
+CoverType,Budgets+Groups,3.48999,0.834565
+CoverType,Fast Selection,4.18181,1
+CoverType,Moderate,1.53063,0.36602
+CoverType,k-Center,20.3689,4.87083
+CoverType,EL2N,2.66238,0.636657
+CoverType,GraNd,2.76791,0.661893
+CoverType,CRAIG,137.366,32.8485
+CoverType,Forgetting,2.55268,0.610425
+Diabetes,Random,0.00620212,0.00538615
+Diabetes,Budgets+Groups,0.875816,0.760591
+Diabetes,Fast Selection,1.15149,1
+Diabetes,Moderate,0.41988,0.364639
+Diabetes,k-Center,9.00643,7.82152
+Diabetes,EL2N,0.522054,0.453371
+Diabetes,GraNd,0.554822,0.481828
+Diabetes,CRAIG,119.702,103.953
+Diabetes,Forgetting,0.652952,0.567048
+Diabetes130US,Random,0.0013372,0.00123183
+Diabetes130US,Budgets+Groups,0.711172,0.655133
+Diabetes130US,Fast Selection,1.08554,1
+Diabetes130US,Moderate,0.764921,0.704646
+Diabetes130US,k-Center,8.63878,7.95806
+Diabetes130US,EL2N,0.495289,0.45626
+Diabetes130US,GraNd,0.57134,0.526319
+Diabetes130US,CRAIG,27.2323,25.0864
+Diabetes130US,Forgetting,1.25686,1.15782
+KDDCup99,Random,0.00944436,0.00194386
+KDDCup99,Budgets+Groups,3.99979,0.823246
+KDDCup99,Fast Selection,4.85856,1
+KDDCup99,Moderate,2.15433,0.443409
+KDDCup99,k-Center,19.8747,4.09066
+KDDCup99,EL2N,3.28306,0.675726
+KDDCup99,GraNd,3.45627,0.711378
+KDDCup99,CRAIG,99.9326,20.5683
+KDDCup99,Forgetting,5.60028,1.15266

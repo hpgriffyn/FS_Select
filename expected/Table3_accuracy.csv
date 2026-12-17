@@ -1,0 +1,61 @@
+dataset,method,mean,fs_better,fs_ns,fs_worse
+Airlines,Random,63.9738,0,14,0
+Airlines,Budgets+Groups,63.9742,0,14,0
+Airlines,Fast Selection,63.9807,,,
+Airlines,Moderate,57.7122,13,1,0
+Airlines,k-Center,62.8171,8,0,6
+Airlines,EL2N,36.7873,14,0,0
+Airlines,GraNd,37.1127,,,
+Airlines,CRAIG,61.1157,14,0,0
+Airlines,Forgetting,44.1579,14,0,0
+Airlines,Full data,64.06,,,
+CalorieBurn,Random,94.5284,10,4,0
+CalorieBurn,Budgets+Groups,94.5441,1,13,0
+CalorieBurn,Fast Selection,94.5442,,,
+CalorieBurn,Moderate,92.8233,14,0,0
+CalorieBurn,k-Center,94.1467,14,0,0
+CalorieBurn,EL2N,62.0179,14,0,0
+CalorieBurn,GraNd,76.1432,,,
+CalorieBurn,CRAIG,94.5262,11,3,0
+CalorieBurn,Forgetting,93.9878,14,0,0
+CalorieBurn,Full data,94.53,,,
+CoverType,Random,72.227,0,8,6
+CoverType,Budgets+Groups,72.1877,0,13,1
+CoverType,Fast Selection,72.1862,,,
+CoverType,Moderate,55.2041,14,0,0
+CoverType,k-Center,71.2841,13,1,0
+CoverType,EL2N,29.0919,14,0,0
+CoverType,GraNd,28.9744,,,
+CoverType,CRAIG,71.1128,11,3,0
+CoverType,Forgetting,39.1364,14,0,0
+CoverType,Full data,72.29,,,
+Diabetes,Random,86.1641,0,0,14
+Diabetes,Budgets+Groups,85.998,0,14,0
+Diabetes,Fast Selection,85.995,,,
+Diabetes,Moderate,70.6875,14,0,0
+Diabetes,k-Center,86.1478,0,0,14
+Diabetes,EL2N,34.4562,14,0,0
+Diabetes,GraNd,45.6355,,,
+Diabetes,CRAIG,84.4252,9,0,5
+Diabetes,Forgetting,63.8389,14,0,0
+Diabetes,Full data,86.21,,,
+Diabetes130US,Random,56.9424,0,13,1
+Diabetes130US,Budgets+Groups,56.8614,0,14,0
+Diabetes130US,Fast Selection,56.864,,,
+Diabetes130US,Moderate,47.873,14,0,0
+Diabetes130US,k-Center,51.2397,14,0,0
+Diabetes130US,EL2N,38.0965,14,0,0
+Diabetes130US,GraNd,42.0388,,,
+Diabetes130US,CRAIG,54.6063,13,1,0
+Diabetes130US,Forgetting,39.1883,14,0,0
+Diabetes130US,Full data,58.31,,,
+KDDCup99,Random,99.8762,0,14,0
+KDDCup99,Budgets+Groups,99.8727,1,13,0
+KDDCup99,Fast Selection,99.8745,,,
+KDDCup99,Moderate,92.3232,14,0,0
+KDDCup99,k-Center,99.8187,6,1,7
+KDDCup99,EL2N,98.9129,9,5,0
+KDDCup99,GraNd,99.251,,,
+KDDCup99,CRAIG,99.8636,0,6,8
+KDDCup99,Forgetting,99.5126,9,2,3
+KDDCup99,Full data,99.93,,,
