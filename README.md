@@ -36,8 +36,19 @@ the subset.
 | `figures/` | figures written by the scripts |
 | `expected/` | reference copies of `data/` for verification |
 
-The datasets themselves are third-party files and are not included. Download them from their
-original sources to re-run the notebooks.
+Two datasets are included in `notebooks/` so that the Diabetes-130 and Calorie Burn notebooks run as they are:
+
+* `diabetic_data.csv` and `IDS_mapping.csv` (Diabetes 130-US Hospitals, 1999-2008). Released under
+  CC BY 4.0. Strack et al., 2014; UCI Machine Learning Repository, data set 296,
+  https://archive.ics.uci.edu/dataset/296
+* `calorie_efficiency_dataset.csv` (Calorie Burn Efficiency Dataset). Source: Kaggle, uploader
+  `parasharmanu`,
+  https://www.kaggle.com/datasets/parasharmanu/close-to-realistic-calorie-efficiency-dataset.
+  The dataset page shows no license; the terms of the source apply.
+
+The other datasets (Airlines, CoverType, KDD Cup 99, Diabetes-BRFSS 2015) are not included. The first
+three are downloaded automatically on the first run, and the Diabetes-BRFSS 2015 file can be
+downloaded from its source (UCI data set 891).
 
 ## Reproducing the tables and figures
 
